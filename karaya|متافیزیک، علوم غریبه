@@ -1,0 +1,180 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>علوم غریبه KARAYA | متافیزیک، جفر و طلسمات</title>
+
+<meta name="description" content="KARAYA؛ معرفی و بررسی علوم غریبه، متافیزیک، جفر جامع و طلسمات. به گروه تلگرامی کارایا بپیوندید.">
+
+<meta name="keywords" content="علوم غریبه, علوم غریبه KARAYA, متافیزیک, جفر, جفر جامع, طلسمات, کارایا">
+
+<meta name="robots" content="index, follow">
+
+<meta property="og:title" content="KARAYA | علوم غریبه و متافیزیک">
+<meta property="og:description" content="جفر، متافیزیک و بررسی متون علوم غریبه">
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Tahoma, sans-serif;
+  background: #f7f7f9;
+  color: #222;
+}
+
+header {
+  background: white;
+  text-align: center;
+  padding: 40px 15px;
+  box-shadow: 0 3px 15px #0000000c;
+}
+
+header h1 {
+  font-size: 40px;
+  letter-spacing: 4px;
+  color: #b18b40;
+  margin: 0;
+}
+
+header p {
+  color: #777;
+  font-size: 13px;
+}
+
+.container {
+  max-width: 480px;
+  margin: 30px auto;
+  padding: 15px;
+}
+
+.intro {
+  text-align: center;
+  line-height: 2;
+  margin-bottom: 30px;
+}
+
+.intro h2 {
+  color: #b18b40;
+}
+
+.intro p {
+  color: #777;
+  font-size: 14px;
+}
+
+.card {
+  display: block;
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  margin-bottom: 25px;
+  text-decoration: none;
+  color: #222;
+  box-shadow: 0 5px 25px #00000010;
+  transition: .3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+}
+
+.info {
+  padding: 20px;
+  text-align: center;
+}
+
+.info h2 {
+  color: #a58036;
+  font-size: 21px;
+}
+
+.info p {
+  color: #999;
+  font-size: 13px;
+}
+
+.btn {
+  display: inline-block;
+  background: #b18b40;
+  color: white;
+  padding: 12px 30px;
+  border-radius: 30px;
+  margin-top: 10px;
+  font-size: 13px;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  color: #aaa;
+  font-size: 12px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>KARAYA</h1>
+  <p>علوم غریبه | متافیزیک | جفر</p>
+</header>
+
+<main class="container">
+
+<section class="intro">
+  <h2>به دنیای KARAYA خوش آمدید</h2>
+  <p>
+    آشنایی با علوم غریبه، متافیزیک،
+    جفر و بررسی متون تاریخی و سنتی.
+  </p>
+</section>
+
+<a class="card" href="https://t.me/karaya1">
+  <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?w=900" alt="جفر">
+  <div class="info">
+    <h2>🔮 سوالات جفر</h2>
+    <p>آشنایی و بررسی مباحث جفر</p>
+    <span class="btn">ورود به گروه تلگرام</span>
+  </div>
+</a>
+
+<a class="card" href="https://t.me/karaya1">
+  <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=900" alt="متافیزیک">
+  <div class="info">
+    <h2>✨ متافیزیک</h2>
+    <p>مطالعه مباحث و دیدگاه‌های متافیزیکی</p>
+    <span class="btn">ورود به گروه تلگرام</span>
+  </div>
+</a>
+
+<a class="card" href="https://t.me/karaya1">
+  <img src="https://images.unsplash.com/photo-1509228468518-180dd4864904?w=900" alt="طلسمات">
+  <div class="info">
+    <h2>📜 طلسمات</h2>
+    <p>بررسی تاریخی و فرهنگی متون طلسمات</p>
+    <span class="btn">ورود به گروه تلگرام</span>
+  </div>
+</a>
+
+</main>
+
+<footer>
+  KARAYA © 2026
+  <p>علوم غریبه و متافیزیک</p>
+</footer>
+
+</body>
+</html>
